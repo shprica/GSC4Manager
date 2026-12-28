@@ -9,11 +9,11 @@ This repository distributes the application only. It does not contain the test s
 
 ## Download and install
 
-Download `GSC4Manager-v1.0.2.0-x64.zip` from the latest GitHub Release, extract it, and follow the bilingual instructions in `INSTALL.md`.
+Download `GSC4Manager-v1.0.2.3-x64.zip` from the latest GitHub Release, extract it, and follow the bilingual instructions in `INSTALL.md`.
 
 The ZIP contains:
 
-- `GSC4Manager_1.0.2.0_x64.msix`
+- `GSC4Manager_1.0.2.3_x64.msix`
 - `GSC4Manager.cer`
 - `INSTALL.md`
 - `INSTALL-PL.md`
@@ -24,6 +24,7 @@ The ZIP contains:
 - Windows: **x64**
 - Connection: physical GSC-4 USB virtual COM port
 - The app does not connect automatically at startup
+- The USB driver installer uses the signed ST VCP INF/CAT package and DPInst; the broken InstallShield wrapper is excluded
 - Firmware upgrade is intentionally unavailable
 - `.gsc4backup` is a supported device-settings backup, not a firmware or full flash image
 - `.gsc4profile` is an editor profile, not a replacement for a device backup
@@ -31,7 +32,7 @@ The ZIP contains:
 ## First connection
 
 1. Connect the GSC-4 by USB.
-2. Start GSC4 Manager and allow the ST Virtual COM Port driver installation prompt if Windows does not already have the driver.
+2. Start GSC4 Manager and allow the signed ST Virtual COM Port driver installation prompt if Windows does not already have the driver.
 3. Select **Connect**.
 4. Use **Refresh ports**, then **Scan & select GSC-4**.
 5. Select **Connect device** and choose **Read settings from device**.
