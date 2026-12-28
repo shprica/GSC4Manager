@@ -1,7 +1,7 @@
 # GSC4 Manager
 
 > [!WARNING]
-> **Use at your own risk.** GSC4 Manager has been tested with G-LAB GSC-4 firmware **1.12**. Before changing any setting, create a **Backup** in the app and keep the generated `.gsc4backup` file in a safe place. You are responsible for verifying your controller's configuration and for any partial or incorrect write.
+> **Use at your own risk.** GSC4 Manager has been tested with G-LAB GSC-4 firmware **1.12**. Before changing any setting, create a backup on the GSC-4 hardware itself using the device's backup function, and also create a **Backup** in the app and keep the generated `.gsc4backup` file in a safe place. You are responsible for verifying your controller's configuration and for any partial or incorrect write.
 
 GSC4 Manager is a Windows desktop editor for G-LAB GSC-4 controllers. It connects through the controller's USB virtual COM port and provides a faster, organized way to manage settings, MIDI devices, banks, presets, loops, switches, expression settings, and device backups.
 
