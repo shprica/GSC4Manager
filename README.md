@@ -9,11 +9,11 @@ This repository distributes the application only. It does not contain the test s
 
 ## Download and install
 
-Download `GSC4Manager-v1.0.1.0-x64.zip` from the latest GitHub Release, extract it, and follow the bilingual instructions in `INSTALL.md`.
+Download `GSC4Manager-v1.0.2.0-x64.zip` from the latest GitHub Release, extract it, and follow the bilingual instructions in `INSTALL.md`.
 
 The ZIP contains:
 
-- `GSC4Manager_1.0.1.0_x64.msix`
+- `GSC4Manager_1.0.2.0_x64.msix`
 - `GSC4Manager.cer`
 - `INSTALL.md`
 - `INSTALL-PL.md`
