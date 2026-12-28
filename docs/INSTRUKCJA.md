@@ -13,6 +13,8 @@ Wszystkie zmiany wykonujesz na własne ryzyko. Błąd połączenia lub przerwani
 
 ## Połączenie
 
+![Sekcja Connect](images/connect.png)
+
 Aplikacja nie łączy się automatycznie.
 
 - **Refresh ports** — odświeża listę portów COM systemu Windows.
@@ -45,6 +47,8 @@ Przywracane są obsługiwane ustawienia globalne, wejście MIDI, wyjścia, chara
 
 ## Ustawienia
 
+![Sekcja Settings](images/settings.png)
+
 Sekcja Settings zawiera:
 
 - Tylko banki użytkownika
@@ -64,6 +68,8 @@ Obsługiwane zmiany są zapisywane po krótkiej przerwie i weryfikowane, jeśli 
 
 ## Urządzenia MIDI
 
+![Sekcja MIDI devices](images/midi-devices.png)
+
 Dostępnych jest dziesięć urządzeń MIDI. Każde ma:
 
 - Nazwę i stan aktywny/nieaktywny
@@ -75,6 +81,8 @@ Dostępnych jest dziesięć urządzeń MIDI. Każde ma:
 Zmiany są zapisywane w wybranym urządzeniu i sprawdzane przez ponowny odczyt.
 
 ## Banki i presety
+
+![Sekcja Banks and presets](images/banks-presets.png)
 
 Edytor pokazuje 100 banków i dziesięć presetów w każdym banku. Możliwe działania:
 
@@ -106,6 +114,8 @@ Przycisk **+/-** na kafelku MIDI otwiera edytor działań. Można dodać:
 - Zastosowanie szablonu wymaga potwierdzenia i zachowuje numer banku/presetu docelowego.
 
 ## Utilities
+
+![Sekcja Utilities](images/utilities.png)
 
 Sekcja Utilities zawiera:
 

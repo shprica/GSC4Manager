@@ -13,6 +13,8 @@ All device changes are made at your own risk. A serial error or cancellation can
 
 ## Connect
 
+![Connect section](images/connect.png)
+
 The app does not connect automatically.
 
 - **Refresh ports** — reloads Windows COM ports.
@@ -45,6 +47,8 @@ Restorable coverage includes supported global options, MIDI input, switch output
 
 ## Settings
 
+![Settings section](images/settings.png)
+
 The Settings section manages:
 
 - Recall user banks only
@@ -64,6 +68,8 @@ Supported device-backed changes are written after a short pause and verified whe
 
 ## MIDI devices
 
+![MIDI devices section](images/midi-devices.png)
+
 Ten MIDI-device slots are available. Each device supports:
 
 - Name and active/inactive state
@@ -75,6 +81,8 @@ Ten MIDI-device slots are available. Each device supports:
 MIDI-device changes are written to the selected device and checked by reading the record back.
 
 ## Banks and presets
+
+![Banks and presets section](images/banks-presets.png)
 
 All 100 banks and ten presets per bank are displayed as a visual editor.
 
@@ -108,6 +116,8 @@ The **+/-** button on a MIDI-device tile opens the action editor. Depending on t
 - Applying a template asks for confirmation and preserves the selected destination bank/preset numbers.
 
 ## Utilities
+
+![Utilities section](images/utilities.png)
 
 The Utilities section provides:
 
