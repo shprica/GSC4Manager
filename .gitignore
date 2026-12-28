@@ -1,0 +1,6 @@
+*.pfx
+*.p12
+*.key
+release-work/
+bin/
+obj/
