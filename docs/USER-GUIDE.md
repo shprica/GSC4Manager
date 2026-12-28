@@ -96,7 +96,7 @@ Available actions include:
 - Copy/paste presets and banks within the session
 - Save and apply reusable bank and preset templates
 
-Supported changes automatically write to the connected GSC-4. Disconnected edits remain local and are not sent later. Bank wah-pad assignments and the profile-only Program Change field are stored in editor profiles but are not sent as verified device writes.
+Supported changes automatically write to the connected GSC-4. Disconnected edits remain local and are not sent later. Program Change actions added for a configured MIDI device are written and read back with the preset. Bank wah-pad assignments remain editor-only because their device write format is not verified.
 
 ## MIDI actions
 

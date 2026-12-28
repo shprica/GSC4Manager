@@ -94,7 +94,7 @@ Edytor pokazuje 100 banków i dziesięć presetów w każdym banku. Możliwe dzi
 - Kopiowanie i wklejanie banków/presetów w bieżącej sesji
 - Zapisywanie i używanie szablonów banków oraz presetów
 
-Zmiany obsługiwane przez urządzenie są automatycznie zapisywane. Zmiany wykonane bez połączenia pozostają lokalne. Ustawienia wah banku i pole Program Change przeznaczone tylko dla profilu nie są wysyłane jako zweryfikowane zapisy do urządzenia.
+Zmiany obsługiwane przez urządzenie są automatycznie zapisywane. Zmiany wykonane bez połączenia pozostają lokalne. Akcje Program Change przypisane do skonfigurowanego urządzenia MIDI są zapisywane i ponownie odczytywane razem z presetem. Ustawienia wah banku pozostają wyłącznie w edytorze, ponieważ ich format zapisu do urządzenia nie jest zweryfikowany.
 
 ## Działania MIDI
 
